@@ -1,0 +1,2716 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="sticker">
+  <title>國中英語八上 Unit 6｜單字與片語闖關測驗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,400..900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js" defer></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Sticker style) */
+      --background: #fef7ff;
+      --surface-container-low: #ffffff;
+      --surface-container: #f8eef8;
+      --surface-container-high: #f2e8f2;
+
+      /* Ink */
+      --on-surface: #2e1a28;
+      --on-surface-variant: #604868;
+
+      /* Rules */
+      --outline: #907898;
+      --outline-variant: #dcc8e0;
+
+      /* Accents */
+      --primary: #c2207f;
+      --on-primary: #ffffff;
+      --primary-container: #f080c0;
+      --primary-container-soft: #fde2f2;
+      --on-primary-container: #2e1a28;
+      --secondary: #7c52aa;
+      --on-secondary: #ffffff;
+      --secondary-container-soft: #efe6fb;
+      --tertiary: #0096cc;
+      --tertiary-container-soft: #dff4fc;
+      --error: #c53030;
+      --on-error: #ffffff;
+      --error-container: #fee2e2;
+
+      /* Semantic */
+      --positive: #15803d;
+      --on-positive: #ffffff;
+      --positive-container: #dcfce7;
+      --warning: #b45309;
+      --warning-container: #fef3c7;
+
+      /* Focus ring */
+      --focus: #c2207f;
+
+      /* Data series */
+      --data-1: #c2207f;
+      --data-2: #7c52aa;
+      --data-3: #0096cc;
+      --data-4: #d96a00;
+      --data-context: #c8b8d0;
+
+      /* Fonts */
+      --font-headline: 'DM Sans', 'Noto Sans TC', sans-serif;
+      --font-body: 'DM Sans', 'Noto Sans TC', sans-serif;
+      --font-label: 'DM Sans', 'Noto Sans TC', sans-serif;
+
+      /* Shape */
+      --rounded-sm: 0.75rem;
+      --rounded: 1rem;
+      --rounded-lg: 2rem;
+      --rounded-full: 9999px;
+
+      /* Style effects (tinted colorful shadows) */
+      --shadow-pink: 0 4px 16px rgb(224 64 160 / 0.2);
+      --shadow-pink-deep: 0 10px 28px rgb(224 64 160 / 0.32);
+      --shadow-grape: 0 4px 16px rgb(124 82 170 / 0.2);
+      --shadow-grape-deep: 0 10px 28px rgb(124 82 170 / 0.32);
+      --shadow-sky: 0 4px 16px rgb(0 150 204 / 0.2);
+      --shadow-positive: 0 4px 16px rgb(21 128 61 / 0.18);
+      --shadow-error: 0 4px 16px rgb(197 48 48 / 0.18);
+      --focus-ring: 0 0 0 3px var(--focus);
+      --pop-scale: scale(1.03);
+      --press-scale: scale(0.97);
+      --lift: translateY(-4px);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.5rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.55vw, 1.55rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.2rem);
+      --body-size: clamp(0.95rem, 0.92rem + 0.15vw, 1.02rem);
+      --label-size: 0.78rem;
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.25rem;
+      --space-2xl: 3.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Typography */
+    .display {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: var(--display-size);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .display em {
+      font-style: normal;
+      color: var(--primary);
+    }
+    h2 {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    h3 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      line-height: 1.35;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .lede {
+      margin: 0;
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+      font-size: var(--body-size);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-lg);
+    }
+    .card-sky { box-shadow: var(--shadow-sky); }
+    .card-grape { box-shadow: var(--shadow-grape); }
+    .hero-panel {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    /* Buttons (pills everywhere) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 2px solid transparent;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  box-shadow var(--dur-short) var(--ease-out),
+                  background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover:not(:disabled) { transform: var(--pop-scale); }
+    .btn:active:not(:disabled) { transform: var(--press-scale); }
+    .btn:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-pink);
+    }
+    .btn-primary:hover:not(:disabled) { box-shadow: var(--shadow-pink-deep); }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      box-shadow: var(--shadow-grape);
+    }
+    .btn-secondary:hover:not(:disabled) { box-shadow: var(--shadow-grape-deep); }
+
+    .btn-soft {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      border-color: var(--outline-variant);
+    }
+    .btn-soft:hover:not(:disabled) {
+      background: var(--surface-container-high);
+      border-color: var(--outline);
+    }
+
+    .btn-quiet {
+      background: transparent;
+      color: var(--primary);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .btn-quiet:hover:not(:disabled) {
+      background: var(--primary-container-soft);
+    }
+
+    .btn-sm {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      font-size: 0.88rem;
+    }
+
+    .icon-sm {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Header Top Row & Student Info */
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-lg);
+    }
+    .hero-title-wrap {
+      display: grid;
+      gap: var(--space-sm);
+      flex: 1 1 340px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    .student-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+      padding: var(--space-md);
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+    }
+    .field-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      padding-left: var(--space-sm);
+    }
+    .pill-input {
+      min-height: 44px;
+      width: 100%;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 500;
+      transition: border-color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .pill-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: var(--focus-ring);
+    }
+    .pill-input.is-error {
+      border-color: var(--error);
+      box-shadow: var(--shadow-error);
+    }
+    .pill-input.is-success {
+      border-color: var(--positive);
+      box-shadow: var(--shadow-positive);
+    }
+
+    /* Toggle pill switch */
+    .toggle-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: 2px solid var(--outline-variant);
+      border-radius: var(--rounded-full);
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--on-surface);
+      transition: border-color var(--dur-micro) var(--ease-out),
+                  transform var(--dur-short) var(--ease-bounce);
+    }
+    .toggle-pill:hover {
+      border-color: var(--primary);
+      transform: var(--pop-scale);
+    }
+    .toggle-pill[aria-pressed="true"] {
+      background: var(--primary-container-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Scoreboard KPI Row */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .kpi-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      box-shadow: var(--shadow-pink);
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .kpi-card:nth-child(2) { box-shadow: var(--shadow-sky); }
+    .kpi-card:nth-child(3) { box-shadow: var(--shadow-grape); }
+    .kpi-card:nth-child(4) { box-shadow: var(--shadow-pink); }
+    .kpi-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .kpi-value {
+      font-size: clamp(1.45rem, 1.2rem + 0.8vw, 1.9rem);
+      font-weight: 900;
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+    .kpi-value.accent { color: var(--primary); }
+    .kpi-value.grape { color: var(--secondary); }
+    .kpi-caption {
+      font-size: 0.82rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Stage Map */
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+    .stage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .stage-btn {
+      text-align: left;
+      background: var(--surface-container-low);
+      border: 2px solid transparent;
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      box-shadow: var(--shadow-pink);
+      cursor: pointer;
+      display: grid;
+      gap: var(--space-sm);
+      align-content: space-between;
+      min-height: 44px;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  box-shadow var(--dur-short) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+    }
+    .stage-btn:nth-child(3n+2) { box-shadow: var(--shadow-sky); }
+    .stage-btn:nth-child(3n+3) { box-shadow: var(--shadow-grape); }
+    .stage-btn:hover {
+      transform: var(--lift);
+    }
+    .stage-btn.is-active {
+      border-color: var(--primary);
+      box-shadow: var(--shadow-pink-deep);
+    }
+    .stage-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .stage-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded-full);
+      font-size: var(--label-size);
+      font-weight: 700;
+      background: var(--surface-container);
+      color: var(--secondary);
+    }
+    .stage-badge.done {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+    .stage-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--on-surface);
+      line-height: 1.35;
+    }
+    .stage-sub {
+      font-size: 0.84rem;
+      color: var(--on-surface-variant);
+      line-height: 1.4;
+    }
+    .mini-progress-track {
+      height: 8px;
+      width: 100%;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .mini-progress-fill {
+      height: 100%;
+      border-radius: var(--rounded-full);
+      background: var(--tertiary);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+
+    /* Active Quiz Arena */
+    .quiz-arena {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-grape);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-lg);
+      container-type: inline-size;
+    }
+    .quiz-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .tag-grape {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--secondary);
+      color: var(--secondary);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+    .tag-pink {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: var(--label-size);
+      font-weight: 800;
+    }
+    .quiz-progress-wrap {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .quiz-progress-labels {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      font-variant-numeric: tabular-nums;
+    }
+    .quiz-progress-track {
+      height: 14px;
+      width: 100%;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .quiz-progress-fill {
+      height: 100%;
+      border-radius: var(--rounded-full);
+      background: var(--tertiary);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+
+    /* Question Prompt */
+    .question-box {
+      display: grid;
+      gap: var(--space-md);
+      padding: var(--space-lg);
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+    }
+    .question-prompt-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-md);
+    }
+    .question-en {
+      font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.38rem);
+      font-weight: 700;
+      color: var(--on-surface);
+      line-height: 1.55;
+      margin: 0;
+      flex: 1 1 280px;
+    }
+    .blank-mark {
+      display: inline-block;
+      min-width: 72px;
+      padding: 0 var(--space-sm);
+      margin: 0 2px;
+      border-bottom: 3px solid var(--primary);
+      color: var(--primary);
+      text-align: center;
+      font-weight: 800;
+    }
+    .question-zh-cue {
+      margin: 0;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--secondary);
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      width: fit-content;
+    }
+
+    /* Visual Clothing SVG Badge inside question when present */
+    .visual-cue-strip {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      width: fit-content;
+    }
+    .visual-cue-caption {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+
+    /* Choice Grid */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    @container (max-width: 520px) {
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .option-btn {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      min-height: 54px;
+      width: 100%;
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 700;
+      text-align: left;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+    .option-btn:hover:not(:disabled) {
+      transform: var(--pop-scale);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-pink);
+    }
+    .option-btn:active:not(:disabled) {
+      transform: var(--press-scale);
+    }
+    .option-btn:disabled {
+      cursor: default;
+      transform: none;
+    }
+    .option-key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--secondary);
+      font-weight: 800;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+    .option-btn.is-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--positive);
+      box-shadow: var(--shadow-positive);
+    }
+    .option-btn.is-correct .option-key {
+      background: var(--positive);
+      color: var(--on-positive);
+    }
+    .option-btn.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--error);
+      box-shadow: var(--shadow-error);
+    }
+    .option-btn.is-wrong .option-key {
+      background: var(--error);
+      color: var(--on-error);
+    }
+    .option-btn.is-dimmed {
+      opacity: 0.55;
+    }
+
+    /* Typing Input Area */
+    .typing-area {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .typing-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: end;
+    }
+    .typing-input-wrap {
+      flex: 1 1 240px;
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .hint-chip-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+    }
+    .letter-mask {
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--secondary);
+      background: var(--secondary-container-soft);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+    }
+
+    /* Instant Feedback Banner */
+    .feedback-panel {
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      animation: popIn var(--dur-short) var(--ease-bounce);
+    }
+    .feedback-panel.is-correct {
+      background: var(--positive-container);
+      color: var(--on-surface);
+      box-shadow: var(--shadow-positive);
+    }
+    .feedback-panel.is-wrong {
+      background: var(--error-container);
+      color: var(--on-surface);
+      box-shadow: var(--shadow-error);
+    }
+    .feedback-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .feedback-title {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      font-weight: 900;
+      font-size: 1.08rem;
+    }
+    .feedback-title.correct { color: var(--positive); }
+    .feedback-title.wrong { color: var(--error); }
+    .feedback-answer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+    .feedback-explain {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+      line-height: 1.6;
+    }
+    .quiz-footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+    .shortcut-note {
+      font-size: 0.84rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Completion / Summary View */
+    .summary-panel {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .summary-hero {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+    }
+    .rank-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 900;
+      font-size: 1.05rem;
+      box-shadow: var(--shadow-pink);
+    }
+    .breakdown-list {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .breakdown-item {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .breakdown-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-weight: 700;
+      font-size: 0.92rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .bar-track {
+      height: 12px;
+      width: 100%;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: var(--rounded-full);
+      background: var(--data-1);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+    .bar-fill.s2 { background: var(--data-2); }
+    .bar-fill.s3 { background: var(--data-3); }
+    .bar-fill.s4 { background: var(--data-4); }
+    .bar-fill.s5 { background: var(--positive); }
+
+    .wrong-review-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .wrong-item-card {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    /* Reference Drawer Sections (Cheat Sheet & Vocabulary Bank) */
+    .ref-section {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .ref-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: end;
+      gap: var(--space-md);
+    }
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .filter-chip {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+    }
+    .filter-chip:hover {
+      transform: var(--pop-scale);
+      border-color: var(--secondary);
+    }
+    .filter-chip.is-active {
+      background: var(--secondary);
+      border-color: var(--secondary);
+      color: var(--on-secondary);
+      box-shadow: var(--shadow-grape);
+    }
+
+    /* Four Cost Verbs Comparison Table */
+    .table-scroll {
+      overflow-x: auto;
+      border-radius: var(--rounded);
+    }
+    .grammar-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+      font-size: 0.92rem;
+    }
+    .grammar-table th {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 800;
+      text-align: left;
+      padding: var(--space-md);
+    }
+    .grammar-table td {
+      padding: var(--space-md);
+      vertical-align: top;
+      color: var(--on-surface);
+    }
+    .grammar-table tbody tr:nth-child(even) {
+      background: var(--surface-container);
+    }
+    .verb-pill {
+      display: inline-block;
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded-full);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-weight: 800;
+    }
+
+    /* Vocab Grid */
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .vocab-card {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+    .vocab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .vocab-word {
+      font-weight: 900;
+      font-size: 1.08rem;
+      color: var(--primary);
+    }
+    .vocab-pos {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      color: var(--secondary);
+    }
+    .vocab-zh {
+      font-weight: 700;
+      color: var(--on-surface);
+      font-size: 0.96rem;
+    }
+    .vocab-ex {
+      font-size: 0.84rem;
+      color: var(--on-surface-variant);
+      line-height: 1.45;
+    }
+
+    .inline-status {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--positive);
+      min-height: 1.4em;
+    }
+
+    .footer-note {
+      padding: var(--space-lg);
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      display: grid;
+      gap: var(--space-xs);
+      font-size: 0.88rem;
+      color: var(--on-surface-variant);
+    }
+
+    .is-hidden { display: none !important; }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: translateY(8px) scale(0.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-md);
+      }
+      .hero-panel, .quiz-arena {
+        padding: var(--space-lg);
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+    <!-- Hero & Student Setup -->
+    <header class="hero-panel">
+      <div class="hero-top">
+        <div class="hero-title-wrap">
+          <span class="kicker">國中英語 2 上｜Unit 6 單字與片語闖關</span>
+          <h1 class="display">I'll Take Two <em>Pairs</em> of Gloves</h1>
+          <p class="lede">
+            免登入、打開就能練！收錄 Unit 6 服飾配件與成對量詞、穿脫片語、結帳用語、四大花費動詞（spend / cost / take / pay）、未來時間與快時尚高頻字彙，共 5 大關卡 30 道實戰題，提供即時對錯回饋與詳解。
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" id="btn-start-all" onclick="startAllStages()">
+            <i data-lucide="play" class="icon-sm" aria-hidden="true"></i>
+            從第 1 關依序挑戰（30 題）
+          </button>
+          <button type="button" class="btn btn-secondary is-hidden" id="btn-retry-wrong" onclick="startWrongReview()">
+            <i data-lucide="rotate-ccw" class="icon-sm" aria-hidden="true"></i>
+            錯題特訓（<span id="wrong-count-badge">0</span> 題）
+          </button>
+        </div>
+      </div>
+
+      <!-- Optional Student Identity & Quiz Controls -->
+      <div class="student-bar">
+        <div class="field-group">
+          <label class="field-label" for="student-class">班級（選填，匯出成績用）</label>
+          <input class="pill-input" id="student-class" type="text" placeholder="例如：803" oninput="saveStudentInfo()">
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="student-seat">座號（選填）</label>
+          <input class="pill-input" id="student-seat" type="text" placeholder="例如：15" oninput="saveStudentInfo()">
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="student-name">姓名（選填）</label>
+          <input class="pill-input" id="student-name" type="text" placeholder="輸入名字或暱稱" oninput="saveStudentInfo()">
+        </div>
+        <div class="field-group">
+          <span class="field-label">作答設定</span>
+          <div style="display:flex; flex-wrap:wrap; gap:var(--space-sm);">
+            <button type="button" class="toggle-pill" id="btn-shuffle-toggle" aria-pressed="false" onclick="toggleShuffle()">
+              <i data-lucide="shuffle" class="icon-sm" aria-hidden="true"></i>
+              <span id="shuffle-label">順序出題</span>
+            </button>
+            <button type="button" class="btn btn-soft btn-sm" id="btn-reset-all" onclick="handleResetAll(this)">
+              清除紀錄
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Live Scoreboard KPIs -->
+    <section class="kpi-grid" aria-label="即時作答數據">
+      <article class="kpi-card">
+        <span class="kpi-label">累積得分</span>
+        <span class="kpi-value accent" id="kpi-score">0 分</span>
+        <span class="kpi-caption" id="kpi-rank-text">尚未開始闖關</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">已完成題數</span>
+        <span class="kpi-value" id="kpi-done">0 / 30</span>
+        <span class="kpi-caption" id="kpi-stage-done">已完成 0 / 5 關</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">連勝紀錄</span>
+        <span class="kpi-value grape" id="kpi-streak">0 連對</span>
+        <span class="kpi-caption" id="kpi-best-streak">最高紀錄：0 連對</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">總答對率</span>
+        <span class="kpi-value" id="kpi-accuracy">--%</span>
+        <span class="kpi-caption" id="kpi-wrong-summary">待挑戰</span>
+      </article>
+    </section>
+
+    <!-- 5-Stage Map -->
+    <section aria-labelledby="stage-map-heading" style="display:grid; gap:var(--space-md);">
+      <div class="section-header">
+        <div>
+          <h2 id="stage-map-heading">選擇闖關關卡</h2>
+          <p class="lede">可點選任一主題直接單關練習，或從第 1 關一路破關拿滿分。</p>
+        </div>
+      </div>
+      <div class="stage-grid" id="stage-grid"></div>
+    </section>
+
+    <!-- Main Quiz Workspace -->
+    <section class="quiz-arena" id="quiz-arena" aria-labelledby="quiz-stage-title">
+      <div class="quiz-meta-bar">
+        <div class="tag-row">
+          <span class="tag-pink" id="quiz-mode-badge">第 1 關｜服飾配件與成對量詞</span>
+          <span class="tag-grape" id="quiz-type-badge">情境選擇題</span>
+        </div>
+        <div class="tag-row">
+          <button type="button" class="btn btn-soft btn-sm" id="btn-speak-question" onclick="speakCurrentQuestion()">
+            <i data-lucide="volume-2" class="icon-sm" aria-hidden="true"></i>
+            朗讀英文
+          </button>
+          <button type="button" class="btn btn-quiet btn-sm" onclick="toggleCheatSheet()">
+            <i data-lucide="sparkles" class="icon-sm" aria-hidden="true"></i>
+            看四大動詞小抄
+          </button>
+        </div>
+      </div>
+
+      <div class="quiz-progress-wrap">
+        <div class="quiz-progress-labels">
+          <span id="quiz-stage-title">Stage 1: Dressing Up &amp; Pairs</span>
+          <span id="quiz-progress-text">第 1 / 6 題</span>
+        </div>
+        <div class="quiz-progress-track">
+          <div class="quiz-progress-fill" id="quiz-progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <!-- Active Question Area -->
+      <div id="question-view">
+        <div class="question-box">
+          <div class="question-prompt-row">
+            <p class="question-en" id="question-en-text"></p>
+          </div>
+          <div class="visual-cue-strip is-hidden" id="visual-cue-strip">
+            <span id="visual-cue-svg" aria-hidden="true"></span>
+            <span class="visual-cue-caption" id="visual-cue-caption"></span>
+          </div>
+          <p class="question-zh-cue" id="question-zh-cue"></p>
+        </div>
+
+        <!-- Choice Options -->
+        <div class="options-grid" id="options-grid"></div>
+
+        <!-- Typing Challenge -->
+        <div class="typing-area is-hidden" id="typing-area">
+          <div class="hint-chip-line">
+            <span>拼字提示：</span>
+            <span class="letter-mask" id="typing-mask"></span>
+            <button type="button" class="btn btn-soft btn-sm" id="btn-reveal-hint" onclick="revealTypingHint()">
+              <i data-lucide="lightbulb" class="icon-sm" aria-hidden="true"></i>
+              多看一個字母
+            </button>
+          </div>
+          <div class="typing-row">
+            <div class="typing-input-wrap">
+              <label class="field-label" for="typing-input">輸入英文單字或片語（按 Enter 送出）</label>
+              <input class="pill-input" id="typing-input" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="請輸入英文答案…" onkeydown="handleTypingKeydown(event)">
+            </div>
+            <button type="button" class="btn btn-primary" id="btn-submit-typing" onclick="submitTypingAnswer()">
+              檢查答案
+            </button>
+          </div>
+        </div>
+
+        <!-- Instant Feedback Panel -->
+        <div class="feedback-panel is-hidden" id="feedback-panel" role="status" aria-live="polite">
+          <div class="feedback-head">
+            <span class="feedback-title" id="feedback-title"></span>
+            <span class="feedback-answer-pill" id="feedback-answer-pill"></span>
+          </div>
+          <p class="feedback-explain" id="feedback-explain"></p>
+          <div class="quiz-footer-nav">
+            <span class="shortcut-note" id="shortcut-note">提示：可按 Enter 或空白鍵進入下一題</span>
+            <button type="button" class="btn btn-primary" id="btn-next-question" onclick="goNextQuestion()">
+              下一題
+              <i data-lucide="arrow-right" class="icon-sm" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary / Result View -->
+      <div class="summary-panel is-hidden" id="summary-view">
+        <div class="summary-hero">
+          <div style="display:grid; gap:var(--space-xs);">
+            <span class="kicker">闖關結算報告</span>
+            <h2 id="summary-heading">恭喜完成本次挑戰！</h2>
+            <p class="lede" id="summary-subtitle"></p>
+          </div>
+          <div class="rank-badge" id="summary-rank-badge">
+            <i data-lucide="trophy" class="icon-sm" aria-hidden="true"></i>
+            <span id="summary-rank-label">穿搭購物達人</span>
+          </div>
+        </div>
+
+        <div style="display:grid; gap:var(--space-md);">
+          <h3>各主題表現統計</h3>
+          <div class="breakdown-list" id="summary-breakdown"></div>
+        </div>
+
+        <div id="summary-wrong-box" class="is-hidden" style="display:grid; gap:var(--space-sm);">
+          <h3>本輪待加強題目</h3>
+          <div class="wrong-review-list" id="summary-wrong-list"></div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:var(--space-sm); align-items:center;">
+          <button type="button" class="btn btn-primary" id="btn-summary-next-stage" onclick="continueNextStage()">
+            繼續挑戰下一關
+            <i data-lucide="arrow-right" class="icon-sm" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="btn btn-secondary" id="btn-summary-retry-wrong" onclick="startWrongReview()">
+            <i data-lucide="rotate-ccw" class="icon-sm" aria-hidden="true"></i>
+            只重練錯題
+          </button>
+          <button type="button" class="btn btn-soft" onclick="restartCurrentRun()">
+            重新測驗本輪
+          </button>
+          <button type="button" class="btn btn-soft" onclick="exportScoreReport()">
+            <i data-lucide="download" class="icon-sm" aria-hidden="true"></i>
+            下載成績單 (.txt)
+          </button>
+        </div>
+        <div class="inline-status" id="export-status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Collapsible Grammar Cheat Sheet: 4 Cost/Spend/Take/Pay Verbs -->
+    <section class="card card-sky ref-section" aria-labelledby="cheat-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="cheat-heading">四大花費動詞與單位量詞速記卡</h2>
+          <p class="lede">段考必考辨析！搞懂「主詞是人還是物」、「花錢還是花時間」就不會選錯。</p>
+        </div>
+        <button type="button" class="btn btn-soft" id="btn-toggle-cheat" aria-expanded="false" onclick="toggleCheatSheet()">
+          展開速記表
+        </button>
+      </div>
+
+      <div id="cheat-sheet-body" class="is-hidden" style="display:grid; gap:var(--space-lg);">
+        <div class="table-scroll">
+          <table class="grammar-table">
+            <thead>
+              <tr>
+                <th>動詞（過去式）</th>
+                <th>主詞類型</th>
+                <th>花費對象</th>
+                <th>關鍵句型搭配</th>
+                <th>課本經典例句</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="verb-pill">spend</span> (spent)</td>
+                <td>人</td>
+                <td>金錢 / 時間</td>
+                <td>人 + spend + 金錢/時間 + <strong>on 物</strong> / <strong>V-ing</strong></td>
+                <td>Yuki <strong>spent</strong> NT$990 <strong>on</strong> the sunglasses.<br>She <strong>spent</strong> two hours <strong>shopping</strong>.</td>
+              </tr>
+              <tr>
+                <td><span class="verb-pill">cost</span> (cost)</td>
+                <td>物 / 虛主詞 It</td>
+                <td>金錢</td>
+                <td>物 + cost + (人) + 金錢<br>It + cost + 人 + 金錢 + <strong>to V</strong></td>
+                <td>The sweater <strong>cost</strong> me NT$1,000.<br>It <strong>cost</strong> Eric NT$30 <strong>to buy</strong> that book.</td>
+              </tr>
+              <tr>
+                <td><span class="verb-pill">take</span> (took)</td>
+                <td>事 / 虛主詞 It</td>
+                <td>時間</td>
+                <td>It + take + 人 + 時間 + <strong>to V</strong><br>V-ing + take + 人 + 時間</td>
+                <td>It <strong>took</strong> Yuki two hours <strong>to shop</strong> for the sunglasses.</td>
+              </tr>
+              <tr>
+                <td><span class="verb-pill">pay</span> (paid)</td>
+                <td>人</td>
+                <td>金錢</td>
+                <td>人 + pay + 金錢 + <strong>for 物</strong></td>
+                <td>She <strong>paid</strong> NT$1,000 <strong>for</strong> the sweater.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap:var(--space-md);">
+          <div class="vocab-card">
+            <span class="vocab-word">a pair of vs. two pairs of</span>
+            <span class="vocab-zh">一雙／一件 vs. 兩雙／兩件</span>
+            <span class="vocab-ex">
+              本身成雙成對的衣物（shorts, pants, jeans, socks, shoes, gloves, glasses）恆用複數形。量詞超過一雙時，<strong>pair 要加 s</strong>：two <strong>pairs</strong> of gloves。
+            </span>
+          </div>
+          <div class="vocab-card">
+            <span class="vocab-word">price 用 high / low，物品用 expensive / cheap</span>
+            <span class="vocab-zh">價格高低 vs. 物品貴賤</span>
+            <span class="vocab-ex">
+              正確：The <strong>price</strong> is <strong>high</strong>.（價格高）／ The coat is <strong>expensive</strong>.（外套貴）。<br>
+              錯誤：The price is expensive. (X)
+            </span>
+          </div>
+          <div class="vocab-card">
+            <span class="vocab-word">put on / take off + 代名詞</span>
+            <span class="vocab-zh">穿上／脫下（代名詞放中間）</span>
+            <span class="vocab-ex">
+              名詞可放中間或後面：take off your coat / take your coat off。<br>
+              代名詞<strong>只能放中間</strong>：put <strong>it</strong> on / take <strong>them</strong> off。
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unit 6 Full Vocabulary & Phrase Bank -->
+    <section class="card card-grape ref-section" aria-labelledby="vocab-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="vocab-heading">Unit 6 核心單字與片語隨身查</h2>
+          <p class="lede">完整收錄本課 48 個單字與片語，支援分類篩選、即時搜尋與點擊發音。</p>
+        </div>
+        <button type="button" class="btn btn-soft" id="btn-toggle-vocab" aria-expanded="false" onclick="toggleVocabBank()">
+          展開單字庫（48 筆）
+        </button>
+      </div>
+
+      <div id="vocab-bank-body" class="is-hidden" style="display:grid; gap:var(--space-lg);">
+        <div class="ref-toolbar">
+          <div class="chip-row" id="vocab-category-chips"></div>
+          <div class="field-group" style="min-width:min(260px, 100%);">
+            <label class="field-label" for="vocab-search-input">搜尋英文或中文意思</label>
+            <input class="pill-input" id="vocab-search-input" type="search" placeholder="輸入如 gloves、花費、特價…" oninput="filterVocabBank()">
+          </div>
+        </div>
+        <div class="vocab-grid" id="vocab-grid"></div>
+      </div>
+    </section>
+
+    <!-- Footer Note -->
+    <footer class="footer-note">
+      <strong>老師分享與課堂使用說明</strong>
+      <span>
+        本測驗網頁為單一獨立 HTML 檔案，免註冊、免登入即可於電腦或手機瀏覽器開啟作答；老師亦可直接將此檔案上傳至 GitHub Pages 或班級雲端硬碟提供連結給學生練習。題庫與字彙內容整理自國中英語八年級上學期 Unit 6（I'll Take Two Pairs of Gloves）單字表、課本對話、句型練寫與快時尚閱讀教材。
+      </span>
+    </footer>
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    const STAGES = [
+      {
+        id: `stage1`,
+        num: 1,
+        title: `服飾配件與成對量詞`,
+        enTitle: `Stage 1: Dressing Up & Pairs`,
+        desc: `衣物配件、a pair of / two pairs of、put on / take off`
+      },
+      {
+        id: `stage2`,
+        num: 2,
+        title: `逛街殺價與結帳櫃檯`,
+        enTitle: `Stage 2: Shopping & Checkout`,
+        desc: `price, high/low, on sale, total, change, at most, cost an arm and a leg`
+      },
+      {
+        id: `stage3`,
+        num: 3,
+        title: `四大花費動詞大亂鬥`,
+        enTitle: `Stage 3: Spend / Cost / Take / Pay`,
+        desc: `人/物/It 主詞、介系詞 on / for / to V 精準辨析`
+      },
+      {
+        id: `stage4`,
+        num: 4,
+        title: `今晚與明天的計畫`,
+        enTitle: `Stage 4: Future Time & Dialogue`,
+        desc: `will, tonight, tomorrow、ugly / funny sweater 與課文對話`
+      },
+      {
+        id: `stage5`,
+        num: 5,
+        title: `快時尚背後的真相`,
+        enTitle: `Stage 5: Fast Fashion Reading`,
+        desc: `fast, what's more, most, come off, hurt, second 閱讀素養`
+      }
+    ];
+
+    const VISUAL_CUES = {
+      gloves: {
+        caption: `成雙保暖配件（手套）`,
+        svg: `<svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="6" y="10" width="12" height="22" rx="6" fill="var(--primary-container)" stroke="var(--on-surface)" stroke-width="2"/><path d="M18 19h4a3 3 0 0 1 0 6h-4" fill="var(--primary-container)" stroke="var(--on-surface)" stroke-width="2"/><rect x="24" y="10" width="10" height="22" rx="5" fill="var(--tertiary)" stroke="var(--on-surface)" stroke-width="2"/></svg>`
+      },
+      cap: {
+        caption: `前有遮簷的帽子`,
+        svg: `<svg width="42" height="40" viewBox="0 0 42 40" fill="none" aria-hidden="true"><path d="M8 24c0-8 5-13 13-13s13 5 13 13H8z" fill="var(--tertiary)" stroke="var(--on-surface)" stroke-width="2"/><path d="M22 24h16c0 3-4 5-10 5H8v-5h14z" fill="var(--primary-container)" stroke="var(--on-surface)" stroke-width="2"/></svg>`
+      },
+      sweater: {
+        caption: `保暖針織毛衣`,
+        svg: `<svg width="42" height="40" viewBox="0 0 42 40" fill="none" aria-hidden="true"><path d="M13 8l8 3 8-3 8 7-4 5-3-2v14H12V18l-3 2-4-5 8-7z" fill="var(--primary)" stroke="var(--on-surface)" stroke-width="2" stroke-linejoin="round"/><path d="M15 20h12" stroke="var(--on-primary)" stroke-width="2.5" stroke-linecap="round"/></svg>`
+      }
+    };
+
+    const QUESTIONS = [
+      // Stage 1
+      {
+        id: `q1`,
+        stageId: `stage1`,
+        type: `choice`,
+        en: `It's cold outside! Please ______ your coat and gloves before you go out.`,
+        zh: `請選出最適合語意的片語（穿上；戴上）`,
+        options: [`put on`, `take off`, `come off`, `cost`],
+        answer: `put on`,
+        explain: `put on 表示「穿上；戴上」，符合天氣冷出門的語意；take off 是「脫下」，come off 則是「從⋯脫落」。`
+      },
+      {
+        id: `q2`,
+        stageId: `stage1`,
+        type: `choice`,
+        en: `These socks are on sale. I'll take two ______ of socks and a ______ of jeans.`,
+        zh: `請注意成對衣物的量詞單複數變化`,
+        options: [`pairs / pair`, `pair / pairs`, `pairs / pairs`, `pair / pair`],
+        answer: `pairs / pair`,
+        explain: `「兩雙襪子」是 two pairs of socks，pair 要加 s；「一件牛仔褲」因為只有一條褲子，量詞用單數 a pair of jeans。`
+      },
+      {
+        id: `q3`,
+        stageId: `stage1`,
+        type: `typing`,
+        en: `Justin is wearing a blue ______ to keep the sun out of his eyes.`,
+        zh: `文意字彙：（前有遮簷的）帽子`,
+        hintMask: `c _ p（3 個字母）`,
+        visual: `cap`,
+        answer: `cap`,
+        accept: [`cap`],
+        explain: `cap 指「前有遮簷的帽子」（如棒球帽、鴨舌帽）；hat 則通常指四周都有帽緣的帽子。`
+      },
+      {
+        id: `q4`,
+        stageId: `stage1`,
+        type: `choice`,
+        en: `Your shoes are wet and muddy. Please ______ before you walk into the living room.`,
+        zh: `注意「脫下」片語與代名詞的位置`,
+        options: [`take them off`, `take off them`, `put them on`, `put on them`],
+        answer: `take them off`,
+        explain: `進客廳前要把髒鞋子「脫下 (take off)」。當受詞是代名詞 it / them 時，必須放在動詞與副詞中間：take them off。`
+      },
+      {
+        id: `q5`,
+        stageId: `stage1`,
+        type: `choice`,
+        en: `Mom bought a leather ______ for Dad's pants, and a shiny ______ for her finger.`,
+        zh: `選出對應「長褲」與「手指」的配件單字`,
+        options: [`belt / ring`, `tie / glasses`, `skirt / sock`, `shirt / jacket`],
+        answer: `belt / ring`,
+        explain: `belt 是「腰帶；皮帶」，用來固定長褲 (pants)；ring 是「戒指」，戴在手指 (finger) 上。`
+      },
+      {
+        id: `q6`,
+        stageId: `stage1`,
+        type: `typing`,
+        en: `It's freezing today! I'll take two pairs of warm ______.`,
+        zh: `文意字彙：手套（複數形）`,
+        hintMask: `g _ _ _ _ s（6 個字母）`,
+        visual: `gloves`,
+        answer: `gloves`,
+        accept: [`gloves`],
+        explain: `glove 意為「手套」，因雙手成對購買，搭配 two pairs of 時必須用複數形 gloves。`
+      },
+
+      // Stage 2
+      {
+        id: `q7`,
+        stageId: `stage2`,
+        type: `choice`,
+        en: `The ______ of this jacket is too ______. I can't buy it.`,
+        zh: `辨析「價格高低」與「物品貴賤」的形容詞搭配`,
+        options: [`price / high`, `price / expensive`, `cost / cheap`, `total / expensive`],
+        answer: `price / high`,
+        explain: `「價格 (price)」只能用 high（高）或 low（低）來修飾，不能說 price is expensive！要說物品貴才用 The jacket is expensive.。`
+      },
+      {
+        id: `q8`,
+        stageId: `stage2`,
+        type: `typing`,
+        en: `Good news! All the T-shirts in this shop are ______ today — 50% off!`,
+        zh: `片語拼寫：特價中（2 個字）`,
+        hintMask: `o _  s _ _ _（2 個字）`,
+        answer: `on sale`,
+        accept: [`on sale`],
+        explain: `on sale 為固定片語「特價中」，介系詞固定搭配 on，可搭配打折優惠（50% off）使用。`
+      },
+      {
+        id: `q9`,
+        stageId: `stage2`,
+        type: `choice`,
+        en: `I can spend ______ NT$300 on a keychain. If it ______, I won't buy it.`,
+        zh: `選出「最多」與「要價不菲（貴得要命）」的片語`,
+        options: [
+          `at most / costs an arm and a leg`,
+          `in total / is on sale`,
+          `would like / saves money`,
+          `for free / has a low price`
+        ],
+        answer: `at most / costs an arm and a leg`,
+        explain: `at most 表示「最多；至多」；cost an arm and a leg 是習語「極為昂貴；要價不菲」，形容價格高到像要花掉一隻手和一條腿。`
+      },
+      {
+        id: `q10`,
+        stageId: `stage2`,
+        type: `choice`,
+        en: `Clerk: Welcome! What ______ you ______ to buy today?
+Amy: I'm looking for a gift for my mom.`,
+        zh: `店員招呼客人的禮貌用語（想要）`,
+        options: [`would / like`, `will / cost`, `do / pay`, `are / save`],
+        answer: `would / like`,
+        explain: `would like 意為「想要」，疑問句把助動詞 would 移到主詞前：What would you like to buy?`
+      },
+      {
+        id: `q11`,
+        stageId: `stage2`,
+        type: `typing`,
+        en: `Two pairs of sneakers and one backpack are two thousand NT dollars in ______.`,
+        zh: `文意字彙：總計（的）；全部（的）`,
+        hintMask: `t _ _ _ l（5 個字母）`,
+        answer: `total`,
+        accept: [`total`],
+        explain: `in total 為「總計；總共」；前面 two thousand 有確切數字 two，所以 thousand 不加 s。`
+      },
+      {
+        id: `q12`,
+        stageId: `stage2`,
+        type: `choice`,
+        en: `You gave the clerk NT$1,000 for a NT$650 skirt, so she gave you NT$350 in ______.`,
+        zh: `結帳情境字彙：找零`,
+        options: [`change`, `price`, `pair`, `sale`],
+        answer: `change`,
+        explain: `change 作不可數名詞在購物結帳時意為「找零；零錢」；save 則表示「節省（金錢或時間）」。`
+      },
+
+      // Stage 3
+      {
+        id: `q13`,
+        stageId: `stage3`,
+        type: `choice`,
+        en: `Jamie ______ an hour ______ for gloves at another department store yesterday.`,
+        zh: `主詞是人，表示「花費時間做某事」`,
+        options: [`spent / looking`, `cost / to look`, `took / looking`, `paid / to look`],
+        answer: `spent / looking`,
+        explain: `主詞是人 (Jamie) 且後方接時間與動作時，使用人 + spend + 時間 + V-ing，昨天發生要用過去式 spent，後方動詞加 -ing 變成 looking。`
+      },
+      {
+        id: `q14`,
+        stageId: `stage3`,
+        type: `choice`,
+        en: `How much did it ______ Eric ______ that book?`,
+        zh: `虛主詞 It 開頭，表示「花費某人多少錢買⋯」`,
+        options: [`cost / to buy`, `spend / buying`, `take / to buy`, `pay / for`],
+        answer: `cost / to buy`,
+        explain: `虛主詞 It + cost + 人 + 金錢 + to V 表示「做某事花費某人多少錢」。問句已有助動詞 did，所以 cost 用原形，後方接不定詞 to buy。`
+      },
+      {
+        id: `q15`,
+        stageId: `stage3`,
+        type: `choice`,
+        en: `Paula ______ four hundred NT dollars ______ the same T-shirt last week.`,
+        zh: `主詞是人，且物品前有介系詞 for`,
+        options: [`paid / for`, `spent / for`, `cost / on`, `took / to`],
+        answer: `paid / for`,
+        explain: `人 + pay + 金錢 + for + 物品（pay 過去式為 paid）。如果動詞改成 spent，後面物品的介系詞就必須用 on，不可用 for！`
+      },
+      {
+        id: `q16`,
+        stageId: `stage3`,
+        type: `choice`,
+        en: `It usually ______ Josh two hours ______ up the mountain.`,
+        zh: `虛主詞 It 開頭，表示「花費多少時間做某事」`,
+        options: [`takes / to climb`, `spends / climbing`, `costs / to climb`, `pays / climbing`],
+        answer: `takes / to climb`,
+        explain: `表花費「時間」用虛主詞句型：It + take + 人 + 時間 + to V。因有 usually 表習慣且主詞為單數 It，現在式要加 s 成為 takes。`
+      },
+      {
+        id: `q17`,
+        stageId: `stage3`,
+        type: `typing`,
+        en: `The sunglasses cost Yuki NT$990. → Yuki ______ NT$990 on the sunglasses.`,
+        zh: `句型轉換：請填入正確時態的 spend（注意原句時態）`,
+        hintMask: `s _ _ _ t（5 個字母）`,
+        answer: `spent`,
+        accept: [`spent`],
+        explain: `cost 的三態同形（cost–cost–cost）。原句 The sunglasses 為複數卻沒加 s，表示原句是過去式，因此改寫後 spend 也要用過去式 spent！`
+      },
+      {
+        id: `q18`,
+        stageId: `stage3`,
+        type: `choice`,
+        en: `A: ______ did it take them to drive to the park?
+B: It took them three hours.`,
+        zh: `詢問「花費多久時間」要用哪個疑問詞？`,
+        options: [`How long`, `How much`, `How many`, `How often`],
+        answer: `How long`,
+        explain: `答句是 three hours（時間長度），故用 How long 提問。若問「花費多少錢」才用 How much。`
+      },
+
+      // Stage 4
+      {
+        id: `q19`,
+        stageId: `stage4`,
+        type: `choice`,
+        en: `There ______ an ugly Christmas sweater party ______. Let's go together!`,
+        zh: `表達「今晚將會有⋯⋯（活動）」的正確未來式`,
+        options: [`will be / tonight`, `will have / tonight`, `is going to have / yesterday`, `was / tomorrow`],
+        answer: `will be / tonight`,
+        explain: `表達「將會有⋯」用 There will be...（或 There is going to be...），絕對不能寫成 There will have！tonight 意為「今晚」。`
+      },
+      {
+        id: `q20`,
+        stageId: `stage4`,
+        type: `choice`,
+        en: `Cody: What a ______ sweater! You'll look like a walking Christmas tree.
+Jamie: Thanks for lending me yours so I can ______ some money.`,
+        zh: `課本對話情境：選出「滑稽的」與「節省」`,
+        options: [`funny / save`, `cheap / hurt`, `high / pay`, `fast / take`],
+        answer: `funny / save`,
+        explain: `funny 意為「滑稽的；好笑的」；跟朋友借毛衣就不用另外買，可以「節省 (save)」一些錢。`
+      },
+      {
+        id: `q21`,
+        stageId: `stage4`,
+        type: `typing`,
+        en: `It's going to be very cold ______. Don't wear shorts to school!`,
+        zh: `文意字彙：明天（注意單字 m 與 r 的數量）`,
+        hintMask: `t _ _ _ _ _ _ w（8 個字母）`,
+        answer: `tomorrow`,
+        accept: [`tomorrow`],
+        explain: `tomorrow 意為「明天」，常與 will 或 be going to 連用。拼字秘訣：一個 m、兩個 r（to-mor-row）。`
+      },
+      {
+        id: `q22`,
+        stageId: `stage4`,
+        type: `choice`,
+        en: `Alice is going to a dinner party tonight. She will ______ a warm coat over her ______ because it will be cold.`,
+        zh: `未來式 will 接原形動詞 + 晚宴穿搭`,
+        options: [`wear / dress`, `put / socks`, `take off / shirt`, `cost / skirt`],
+        answer: `wear / dress`,
+        explain: `will 後面要接原形動詞 wear（穿著），參加晚宴穿「洋裝 (dress)」外面再搭「大衣 (coat)」。`
+      },
+      {
+        id: `q23`,
+        stageId: `stage4`,
+        type: `choice`,
+        en: `Cody: ______ does this hat cost?
+Jamie: It ______ five hundred NT dollars.`,
+        zh: `問價錢與單數物品主詞的現在式`,
+        options: [`How much / costs`, `How many / spends`, `How long / takes`, `How much / pays`],
+        answer: `How much / costs`,
+        explain: `問價錢用 How much；答句主詞 It 是第三人稱單數且為現在式，動詞 cost 要加 s 變成 costs。`
+      },
+      {
+        id: `q24`,
+        stageId: `stage4`,
+        type: `typing`,
+        en: `Don't spend that much money on a ______. I have a funny one at home.`,
+        zh: `文意字彙：毛衣`,
+        hintMask: `s _ _ _ _ _ r（7 個字母）`,
+        visual: `sweater`,
+        answer: `sweater`,
+        accept: [`sweater`],
+        explain: `sweater 意為「毛衣」，是本課對話主角想為派對準備的服飾。`
+      },
+
+      // Stage 5
+      {
+        id: `q25`,
+        stageId: `stage5`,
+        type: `choice`,
+        en: `Thanks to ______ fashion, people now can buy new clothes with nice designs at ______ prices.`,
+        zh: `快時尚閱讀開頭：選出「快」時尚與「低」價格`,
+        options: [`fast / low`, `slow / expensive`, `cheap / high`, `total / ugly`],
+        answer: `fast / low`,
+        explain: `fast fashion 指「快時尚」；「以低廉的價格」固定用法是 at low prices。`
+      },
+      {
+        id: `q26`,
+        stageId: `stage5`,
+        type: `choice`,
+        en: `Fast fashion companies pay workers very little. ______, most of them use polyester to make clothes.`,
+        zh: `閱讀轉折語：選出表示「而且；更重要的是」的連接詞片語`,
+        options: [`What's more`, `In total`, `At most`, `On sale`],
+        answer: `What's more`,
+        explain: `前句講低薪剝削勞工，後句進一步補充使用聚酯纖維的環境問題，用 What's more（而且）來加強語氣。`
+      },
+      {
+        id: `q27`,
+        stageId: `stage5`,
+        type: `choice`,
+        en: `Polyester ______ the clothes little by little when you wash them, and it goes into the sea and ______ the environment.`,
+        zh: `快時尚危機：從衣物「脫落」並「傷害」環境`,
+        options: [`comes off / hurts`, `puts on / saves`, `takes off / pays`, `costs / changes`],
+        answer: `comes off / hurts`,
+        explain: `come off 意為「從⋯脫落」；hurt 意為「傷害」。主詞 polyester（聚酯纖維）為不可數名詞，現在式動詞皆須加 s。`
+      },
+      {
+        id: `q28`,
+        stageId: `stage5`,
+        type: `choice`,
+        en: `Why do ______ fast fashion companies use polyester? Because it is cheap and fast to make.`,
+        zh: `選出可接複數名詞 companies 的「大部分的」`,
+        options: [`most`, `every`, `each`, `little`],
+        answer: `most`,
+        explain: `most（大部分的）後面接複數名詞 companies；every 和 each 後面只能接單數名詞，little 則接不可數名詞。`
+      },
+      {
+        id: `q29`,
+        stageId: `stage5`,
+        type: `typing`,
+        en: `Before you buy clothes from a fast fashion shop, stop for a ______ and think — do I really need them?`,
+        zh: `文意字彙：秒（stop for a ... 停下來一秒）`,
+        hintMask: `s _ _ _ _ d（6 個字母）`,
+        answer: `second`,
+        accept: [`second`],
+        explain: `second 除了當序數「第二」，在本課閱讀中作名詞「秒」使用，stop for a second 表示「停下來想一秒鐘」。`
+      },
+      {
+        id: `q30`,
+        stageId: `stage5`,
+        type: `choice`,
+        en: `According to the reading, why is fast fashion bad for both workers and the environment?`,
+        zh: `閱讀理解：根據課文，為何快時尚會同時傷害勞工與環境？`,
+        options: [
+          `Companies use cheap workers with low pay and cheap polyester.`,
+          `Companies only sell ugly Christmas sweaters tonight.`,
+          `Workers spend too much time shopping at department stores.`,
+          `Polyester makes the price of every coat very high.`
+        ],
+        answer: `Companies use cheap workers with low pay and cheap polyester.`,
+        explain: `課文指出快時尚企業為了壓低成本，一方面聘請低薪勞工（cheap workers），另一方面使用廉價的聚酯纖維（polyester），洗滌時微纖維流入大海傷害環境。`
+      }
+    ];
+
+    const VOCAB_BANK = [
+      { word: `sweater`, pos: `n.`, zh: `毛衣`, cat: `服飾配件`, ex: `There will be an ugly Christmas sweater party tonight.` },
+      { word: `dress`, pos: `n. / v.`, zh: `洋裝；打扮`, cat: `服飾配件`, ex: `She will wear a warm coat over her dress.` },
+      { word: `cap`, pos: `n.`, zh: `（前有遮簷的）帽子`, cat: `服飾配件`, ex: `He always wears a baseball cap.` },
+      { word: `hat`, pos: `n.`, zh: `帽子（通常有帽緣）`, cat: `服飾配件`, ex: `That yellow hat looks cute on you.` },
+      { word: `shirt`, pos: `n.`, zh: `襯衫`, cat: `服飾配件`, ex: `My dad wears a white shirt to work.` },
+      { word: `T-shirt`, pos: `n.`, zh: `T 恤`, cat: `服飾配件`, ex: `How much did your T-shirt cost?` },
+      { word: `coat`, pos: `n.`, zh: `外套；大衣`, cat: `服飾配件`, ex: `Put on your coat before going out.` },
+      { word: `jacket`, pos: `n.`, zh: `夾克`, cat: `服飾配件`, ex: `This jacket costs two thousand dollars.` },
+      { word: `skirt`, pos: `n.`, zh: `裙子`, cat: `服飾配件`, ex: `She bought a pink skirt on sale.` },
+      { word: `belt`, pos: `n.`, zh: `腰帶；皮帶`, cat: `服飾配件`, ex: `You can use my belt if your jeans are too big.` },
+      { word: `tie`, pos: `n.`, zh: `領帶`, cat: `服飾配件`, ex: `He put on a blue tie for the meeting.` },
+      { word: `jeans`, pos: `n. (pl.)`, zh: `牛仔褲`, cat: `服飾配件`, ex: `Why don't you wear a pair of jeans?` },
+      { word: `pants`, pos: `n. (pl.)`, zh: `長褲`, cat: `服飾配件`, ex: `These black pants are very comfortable.` },
+      { word: `shorts`, pos: `n. (pl.)`, zh: `短褲`, cat: `服飾配件`, ex: `I am going to wear this pair of shorts tomorrow.` },
+      { word: `sock`, pos: `n.`, zh: `襪子（常用複數 socks）`, cat: `服飾配件`, ex: `It costs ninety-nine dollars to buy a new pair of socks.` },
+      { word: `shoe`, pos: `n.`, zh: `鞋（常用複數 shoes）`, cat: `服飾配件`, ex: `Please take off your shoes at the door.` },
+      { word: `sneakers`, pos: `n. (pl.)`, zh: `球鞋`, cat: `服飾配件`, ex: `How much did you spend on those sneakers?` },
+      { word: `gloves`, pos: `n. (pl.)`, zh: `手套`, cat: `服飾配件`, ex: `I'll take two pairs of gloves.` },
+      { word: `glasses`, pos: `n. (pl.)`, zh: `眼鏡`, cat: `服飾配件`, ex: `He is wearing a pair of glasses.` },
+      { word: `ring`, pos: `n.`, zh: `戒指；環狀物`, cat: `服飾配件`, ex: `She got a silver ring for her birthday.` },
+      { word: `backpack`, pos: `n.`, zh: `後背包`, cat: `服飾配件`, ex: `I will spend at most NT$800 on a backpack.` },
+      { word: `keychain`, pos: `n.`, zh: `鑰匙圈`, cat: `服飾配件`, ex: `She bought a cute keychain as a gift.` },
+      { word: `pair`, pos: `n.`, zh: `（一）雙；（一）對`, cat: `服飾配件`, ex: `a pair of shorts / two pairs of gloves` },
+      { word: `put on`, pos: `phr.`, zh: `穿上；戴上`, cat: `服飾配件`, ex: `Put your jacket on; it's chilly.` },
+      { word: `take off`, pos: `phr.`, zh: `脫下`, cat: `服飾配件`, ex: `Please take them off before entering.` },
+
+      { word: `expensive`, pos: `adj.`, zh: `昂貴的`, cat: `價格結帳`, ex: `The gloves were all too expensive.` },
+      { word: `cheap`, pos: `adj.`, zh: `便宜的`, cat: `價格結帳`, ex: `Fast fashion clothes are cheap.` },
+      { word: `high`, pos: `adj.`, zh: `高的（修飾 price）`, cat: `價格結帳`, ex: `Hmm, the price is a little high.` },
+      { word: `low`, pos: `adj.`, zh: `低的（修飾 price）`, cat: `價格結帳`, ex: `People can buy clothes at low prices.` },
+      { word: `price`, pos: `n.`, zh: `價格`, cat: `價格結帳`, ex: `What is the price of this coat?` },
+      { word: `on sale`, pos: `phr.`, zh: `特價中`, cat: `價格結帳`, ex: `All winter coats are on sale now.` },
+      { word: `total`, pos: `n. / adj.`, zh: `總計（的）；全部（的）`, cat: `價格結帳`, ex: `They will cost you two thousand dollars in total.` },
+      { word: `thousand`, pos: `n.`, zh: `千`, cat: `價格結帳`, ex: `I paid two thousand dollars for the coat.` },
+      { word: `change`, pos: `n.`, zh: `找零；零錢`, cat: `價格結帳`, ex: `Here is your change, NT$150.` },
+      { word: `save`, pos: `v.`, zh: `節省；儲存`, cat: `價格結帳`, ex: `Follow these tips and save money.` },
+      { word: `would like`, pos: `phr.`, zh: `想要`, cat: `價格結帳`, ex: `I would like a pair of socks, please.` },
+      { word: `at most`, pos: `phr.`, zh: `最多；至多`, cat: `價格結帳`, ex: `I will spend at most 299 dollars on a phone case.` },
+      { word: `cost an arm and a leg`, pos: `phr.`, zh: `極為昂貴；要價不菲`, cat: `價格結帳`, ex: `That designer bag costs an arm and a leg!` },
+
+      { word: `spend`, pos: `v.`, zh: `花費（時間、金錢）（三態 spend-spent-spent）`, cat: `四大花費動詞`, ex: `He spent two hours studying English.` },
+      { word: `cost`, pos: `v.`, zh: `價錢為；花費（三態 cost-cost-cost）`, cat: `四大花費動詞`, ex: `It costs five hundred NT dollars.` },
+      { word: `take`, pos: `v.`, zh: `花費（時間）（三態 take-took-taken）`, cat: `四大花費動詞`, ex: `It took me an hour to get a cake.` },
+      { word: `pay`, pos: `v.`, zh: `付費（三態 pay-paid-paid）`, cat: `四大花費動詞`, ex: `She paid NT$1,000 for the sweater.` },
+
+      { word: `will`, pos: `aux.`, zh: `將；將會`, cat: `時間與對話`, ex: `There will be a sweater party tonight.` },
+      { word: `tonight`, pos: `adv. / n.`, zh: `今晚`, cat: `時間與對話`, ex: `It'll be very cold tonight.` },
+      { word: `tomorrow`, pos: `adv. / n.`, zh: `明天`, cat: `時間與對話`, ex: `What are you going to wear tomorrow?` },
+      { word: `ugly`, pos: `adj.`, zh: `醜的`, cat: `時間與對話`, ex: `The truth behind those clothes can be ugly.` },
+      { word: `funny`, pos: `adj.`, zh: `滑稽的；好笑的`, cat: `時間與對話`, ex: `What a funny sweater!` },
+
+      { word: `fast`, pos: `adj. / adv.`, zh: `快的；快地`, cat: `快時尚閱讀`, ex: `Thanks to fast fashion, clothes are cheap.` },
+      { word: `what's more`, pos: `phr.`, zh: `而且；更重要的是`, cat: `快時尚閱讀`, ex: `What's more, most companies use polyester.` },
+      { word: `most`, pos: `adj. / pron.`, zh: `大部分的`, cat: `快時尚閱讀`, ex: `Most fast fashion companies want low costs.` },
+      { word: `come off`, pos: `phr.`, zh: `從⋯脫落`, cat: `快時尚閱讀`, ex: `Polyester comes off the clothes when washed.` },
+      { word: `hurt`, pos: `v.`, zh: `傷害（三態 hurt-hurt-hurt）`, cat: `快時尚閱讀`, ex: `Plastic in the sea hurts the environment.` },
+      { word: `second`, pos: `n.`, zh: `秒`, cat: `快時尚閱讀`, ex: `Stop for a second and think.` }
+    ];
+
+    const VOCAB_CATEGORIES = [`全部`, `服飾配件`, `價格結帳`, `四大花費動詞`, `時間與對話`, `快時尚閱讀`];
+
+    // App State (persisted via window.notebookAppApi when hosted)
+    let appState = {
+      studentClass: ``,
+      studentSeat: ``,
+      studentName: ``,
+      shuffleEnabled: false,
+      resultsById: {},     // { q1: true, q2: false, ... }
+      bestStreak: 0,
+      currentStreak: 0
+    };
+
+    // Active Session Run State
+    let runState = {
+      mode: `stage`,       // 'stage' | 'all' | 'wrong'
+      stageId: `stage1`,
+      queue: [],           // array of question objects
+      index: 0,
+      answered: false,
+      hintCharsRevealed: 1,
+      runResults: {},      // { qId: boolean }
+      currentOptions: []   // current question's possibly shuffled options
+    };
+
+    let activeVocabCat = `全部`;
+
+    // ---- Helper: Persistence ----
+    async function saveAppState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (err) {
+          // Non-fatal in standalone mode
+        }
+      }
+    }
+
+    async function loadInitialState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = {
+              studentClass: typeof saved.studentClass === `string` ? saved.studentClass : ``,
+              studentSeat: typeof saved.studentSeat === `string` ? saved.studentSeat : ``,
+              studentName: typeof saved.studentName === `string` ? saved.studentName : ``,
+              shuffleEnabled: Boolean(saved.shuffleEnabled),
+              resultsById: saved.resultsById && typeof saved.resultsById === `object` ? saved.resultsById : {},
+              bestStreak: Number(saved.bestStreak) || 0,
+              currentStreak: Number(saved.currentStreak) || 0
+            };
+          }
+        } catch (err) {
+          // Fallback to defaults
+        }
+      }
+    }
+
+    // ---- Utility Functions ----
+    function shuffleArray(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = copy[i];
+        copy[i] = copy[j];
+        copy[j] = tmp;
+      }
+      return copy;
+    }
+
+    function getWrongQuestionIds() {
+      return Object.keys(appState.resultsById).filter(function(id) {
+        return appState.resultsById[id] === false;
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`)
+        .replace(/'/g, `&#39;`);
+    }
+
+    function formatPromptHtml(enText) {
+      return escapeHtml(enText)
+        .replace(/______/g, `<span class="blank-mark">______</span>`)
+        .replace(/\n/g, `<br>`);
+    }
+
+    function getRankInfo(pct) {
+      if (pct >= 95) return `Unit 6 金牌穿搭詞彙大師`;
+      if (pct >= 80) return `精打細算購物達人`;
+      if (pct >= 60) return `潛力滿分英語探險家`;
+      return `持續進步中，再接再厲！`;
+    }
+
+    // ---- Audio Pronunciation (Web Speech API) ----
+    function speakText(text) {
+      if (!(`speechSynthesis` in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const clean = String(text).replace(/______/g, `blank`);
+        const utter = new SpeechSynthesisUtterance(clean);
+        utter.lang = `en-US`;
+        utter.rate = 0.92;
+        window.speechSynthesis.speak(utter);
+      } catch (err) {
+        // Ignore speech errors cleanly
+      }
+    }
+
+    function speakCurrentQuestion() {
+      const q = runState.queue[runState.index];
+      if (!q) return;
+      const toSpeak = runState.answered
+        ? q.en.replace(/______/g, q.answer.split(`/`)[0].trim())
+        : q.en;
+      speakText(toSpeak);
+    }
+
+    // ---- Render Dashboard KPIs & Stage Map ----
+    function renderKPIs() {
+      const totalQ = QUESTIONS.length;
+      const answeredIds = Object.keys(appState.resultsById);
+      const doneCount = answeredIds.length;
+      const correctCount = answeredIds.filter(function(id) { return appState.resultsById[id] === true; }).length;
+      const wrongCount = doneCount - correctCount;
+      const score = Math.round((correctCount / totalQ) * 100);
+      const accuracy = doneCount > 0 ? Math.round((correctCount / doneCount) * 100) : null;
+
+      let completedStages = 0;
+      STAGES.forEach(function(st) {
+        const stageQs = QUESTIONS.filter(function(q) { return q.stageId === st.id; });
+        const allDone = stageQs.every(function(q) { return typeof appState.resultsById[q.id] === `boolean`; });
+        if (allDone) completedStages++;
+      });
+
+      const scoreEl = document.getElementById(`kpi-score`);
+      const rankEl = document.getElementById(`kpi-rank-text`);
+      const doneEl = document.getElementById(`kpi-done`);
+      const stageDoneEl = document.getElementById(`kpi-stage-done`);
+      const streakEl = document.getElementById(`kpi-streak`);
+      const bestStreakEl = document.getElementById(`kpi-best-streak`);
+      const accEl = document.getElementById(`kpi-accuracy`);
+      const wrongSumEl = document.getElementById(`kpi-wrong-summary`);
+      const retryBtn = document.getElementById(`btn-retry-wrong`);
+      const wrongBadge = document.getElementById(`wrong-count-badge`);
+
+      if (scoreEl) scoreEl.textContent = `${score} 分`;
+      if (rankEl) rankEl.textContent = doneCount === 0 ? `尚未開始闖關` : getRankInfo(accuracy || 0);
+      if (doneEl) doneEl.textContent = `${doneCount} / ${totalQ}`;
+      if (stageDoneEl) stageDoneEl.textContent = `已完成 ${completedStages} / ${STAGES.length} 關`;
+      if (streakEl) streakEl.textContent = `${appState.currentStreak} 連對`;
+      if (bestStreakEl) bestStreakEl.textContent = `最高紀錄：${appState.bestStreak} 連對`;
+      if (accEl) accEl.textContent = accuracy === null ? `--%` : `${accuracy}%`;
+      if (wrongSumEl) {
+        wrongSumEl.textContent = doneCount === 0
+          ? `待挑戰`
+          : (wrongCount === 0 ? `目前零錯題！` : `待複習錯題：${wrongCount} 題`);
+      }
+
+      if (retryBtn && wrongBadge) {
+        wrongBadge.textContent = String(wrongCount);
+        if (wrongCount > 0) {
+          retryBtn.classList.remove(`is-hidden`);
+        } else {
+          retryBtn.classList.add(`is-hidden`);
+        }
+      }
+    }
+
+    function renderStageMap() {
+      const grid = document.getElementById(`stage-grid`);
+      if (!grid) return;
+
+      grid.innerHTML = STAGES.map(function(st) {
+        const qs = QUESTIONS.filter(function(q) { return q.stageId === st.id; });
+        const done = qs.filter(function(q) { return typeof appState.resultsById[q.id] === `boolean`; }).length;
+        const correct = qs.filter(function(q) { return appState.resultsById[q.id] === true; }).length;
+        const pct = Math.round((done / qs.length) * 100);
+        const isActive = runState.mode === `stage` && runState.stageId === st.id;
+        const badgeText = done === qs.length ? `${correct}/${qs.length} 完勝` : `${done}/${qs.length} 題`;
+        const badgeClass = done === qs.length ? `stage-badge done` : `stage-badge`;
+
+        return `
+          <button type="button" class="stage-btn ${isActive ? `is-active` : ``}" onclick="selectStage('${st.id}')">
+            <div class="stage-top">
+              <span class="stage-badge">第 ${st.num} 關</span>
+              <span class="${badgeClass}">${badgeText}</span>
+            </div>
+            <div class="stage-title">${escapeHtml(st.title)}</div>
+            <div class="stage-sub">${escapeHtml(st.desc)}</div>
+            <div class="mini-progress-track">
+              <div class="mini-progress-fill" style="width:${pct}%"></div>
+            </div>
+          </button>
+        `;
+      }).join(``);
+    }
+
+    // ---- Quiz Lifecycle ----
+    function startRun(mode, stageId) {
+      let list = [];
+      if (mode === `stage`) {
+        list = QUESTIONS.filter(function(q) { return q.stageId === stageId; });
+      } else if (mode === `wrong`) {
+        const wrongIds = getWrongQuestionIds();
+        list = QUESTIONS.filter(function(q) { return wrongIds.indexOf(q.id) !== -1; });
+        if (list.length === 0) {
+          list = QUESTIONS.filter(function(q) { return q.stageId === `stage1`; });
+          mode = `stage`;
+          stageId = `stage1`;
+        }
+      } else {
+        list = QUESTIONS.slice();
+      }
+
+      if (appState.shuffleEnabled) {
+        list = shuffleArray(list);
+      }
+
+      runState.mode = mode;
+      runState.stageId = stageId || `stage1`;
+      runState.queue = list;
+      runState.index = 0;
+      runState.runResults = {};
+      runState.answered = false;
+
+      const questionView = document.getElementById(`question-view`);
+      const summaryView = document.getElementById(`summary-view`);
+      if (questionView) questionView.classList.remove(`is-hidden`);
+      if (summaryView) summaryView.classList.add(`is-hidden`);
+
+      renderStageMap();
+      renderCurrentQuestion();
+    }
+
+    function selectStage(stageId) {
+      startRun(`stage`, stageId);
+      const arena = document.getElementById(`quiz-arena`);
+      if (arena) arena.scrollIntoView({ behavior: `smooth`, block: `start` });
+    }
+
+    function startAllStages() {
+      startRun(`all`, `stage1`);
+      const arena = document.getElementById(`quiz-arena`);
+      if (arena) arena.scrollIntoView({ behavior: `smooth`, block: `start` });
+    }
+
+    function startWrongReview() {
+      startRun(`wrong`, `stage1`);
+      const arena = document.getElementById(`quiz-arena`);
+      if (arena) arena.scrollIntoView({ behavior: `smooth`, block: `start` });
+    }
+
+    function restartCurrentRun() {
+      startRun(runState.mode, runState.stageId);
+    }
+
+    function continueNextStage() {
+      const idx = STAGES.findIndex(function(s) { return s.id === runState.stageId; });
+      if (idx >= 0 && idx < STAGES.length - 1) {
+        startRun(`stage`, STAGES[idx + 1].id);
+      } else {
+        startRun(`all`, `stage1`);
+      }
+    }
+
+    function renderCurrentQuestion() {
+      const q = runState.queue[runState.index];
+      if (!q) return;
+
+      runState.answered = false;
+      runState.hintCharsRevealed = 1;
+
+      const stageObj = STAGES.find(function(s) { return s.id === q.stageId; }) || STAGES[0];
+      const modeBadge = document.getElementById(`quiz-mode-badge`);
+      const typeBadge = document.getElementById(`quiz-type-badge`);
+      const stageTitleEl = document.getElementById(`quiz-stage-title`);
+      const progTextEl = document.getElementById(`quiz-progress-text`);
+      const progFillEl = document.getElementById(`quiz-progress-fill`);
+
+      if (modeBadge) {
+        if (runState.mode === `all`) {
+          modeBadge.textContent = `總闖關模式｜第 ${stageObj.num} 關：${stageObj.title}`;
+        } else if (runState.mode === `wrong`) {
+          modeBadge.textContent = `錯題特訓模式｜原第 ${stageObj.num} 關`;
+        } else {
+          modeBadge.textContent = `第 ${stageObj.num} 關｜${stageObj.title}`;
+        }
+      }
+      if (typeBadge) {
+        typeBadge.textContent = q.type === `typing` ? `拼字填空挑戰` : `情境四選一`;
+      }
+      if (stageTitleEl) stageTitleEl.textContent = stageObj.enTitle;
+      if (progTextEl) progTextEl.textContent = `第 ${runState.index + 1} / ${runState.queue.length} 題`;
+      if (progFillEl) {
+        const pct = Math.round(((runState.index) / runState.queue.length) * 100);
+        progFillEl.style.width = `${pct}%`;
+      }
+
+      const enEl = document.getElementById(`question-en-text`);
+      const zhEl = document.getElementById(`question-zh-cue`);
+      if (enEl) enEl.innerHTML = formatPromptHtml(q.en);
+      if (zhEl) zhEl.textContent = `線索：${q.zh}`;
+
+      // Visual SVG cue
+      const cueStrip = document.getElementById(`visual-cue-strip`);
+      const cueSvg = document.getElementById(`visual-cue-svg`);
+      const cueCap = document.getElementById(`visual-cue-caption`);
+      if (cueStrip && cueSvg && cueCap) {
+        if (q.visual && VISUAL_CUES[q.visual]) {
+          cueSvg.innerHTML = VISUAL_CUES[q.visual].svg;
+          cueCap.textContent = VISUAL_CUES[q.visual].caption;
+          cueStrip.classList.remove(`is-hidden`);
+        } else {
+          cueStrip.classList.add(`is-hidden`);
+          cueSvg.innerHTML = ``;
+          cueCap.textContent = ``;
+        }
+      }
+
+      // Hide feedback
+      const fbPanel = document.getElementById(`feedback-panel`);
+      if (fbPanel) {
+        fbPanel.classList.add(`is-hidden`);
+        fbPanel.classList.remove(`is-correct`, `is-wrong`);
+      }
+
+      const optionsGrid = document.getElementById(`options-grid`);
+      const typingArea = document.getElementById(`typing-area`);
+
+      if (q.type === `choice`) {
+        if (optionsGrid) optionsGrid.classList.remove(`is-hidden`);
+        if (typingArea) typingArea.classList.add(`is-hidden`);
+
+        const opts = appState.shuffleEnabled ? shuffleArray(q.options) : q.options.slice();
+        runState.currentOptions = opts;
+        const keys = [`A`, `B`, `C`, `D`];
+        if (optionsGrid) {
+          optionsGrid.innerHTML = opts.map(function(opt, idx) {
+            return `
+              <button type="button" class="option-btn" data-opt-index="${idx}" onclick="submitChoiceAnswer(${idx})">
+                <span class="option-key">${keys[idx]}</span>
+                <span>${escapeHtml(opt)}</span>
+              </button>
+            `;
+          }).join(``);
+        }
+      } else {
+        if (optionsGrid) optionsGrid.classList.add(`is-hidden`);
+        if (typingArea) typingArea.classList.remove(`is-hidden`);
+
+        const maskEl = document.getElementById(`typing-mask`);
+        const inputEl = document.getElementById(`typing-input`);
+        const submitBtn = document.getElementById(`btn-submit-typing`);
+        const hintBtn = document.getElementById(`btn-reveal-hint`);
+
+        if (maskEl) maskEl.textContent = q.hintMask || ``;
+        if (inputEl) {
+          inputEl.value = ``;
+          inputEl.disabled = false;
+          inputEl.classList.remove(`is-error`, `is-success`);
+          setTimeout(function() { inputEl.focus(); }, 60);
+        }
+        if (submitBtn) submitBtn.disabled = false;
+        if (hintBtn) hintBtn.disabled = false;
+      }
+    }
+
+    function submitChoiceAnswer(optIdx) {
+      if (runState.answered) return;
+      const q = runState.queue[runState.index];
+      if (!q) return;
+
+      const selected = runState.currentOptions[optIdx];
+      const isCorrect = selected === q.answer;
+      runState.answered = true;
+
+      const optionsGrid = document.getElementById(`options-grid`);
+      if (optionsGrid) {
+        const btns = optionsGrid.querySelectorAll(`.option-btn`);
+        btns.forEach(function(btn, idx) {
+          btn.disabled = true;
+          const val = runState.currentOptions[idx];
+          if (val === q.answer) {
+            btn.classList.add(`is-correct`);
+          } else if (idx === optIdx && !isCorrect) {
+            btn.classList.add(`is-wrong`);
+          } else {
+            btn.classList.add(`is-dimmed`);
+          }
+        });
+      }
+
+      recordAndShowFeedback(q, isCorrect, selected);
+    }
+
+    function submitTypingAnswer() {
+      if (runState.answered) return;
+      const q = runState.queue[runState.index];
+      const inputEl = document.getElementById(`typing-input`);
+      const submitBtn = document.getElementById(`btn-submit-typing`);
+      const hintBtn = document.getElementById(`btn-reveal-hint`);
+      if (!q || !inputEl) return;
+
+      const raw = inputEl.value.trim().replace(/\s+/g, ` `).toLowerCase();
+      if (!raw) {
+        inputEl.classList.add(`is-error`);
+        inputEl.focus();
+        return;
+      }
+
+      const accepted = (q.accept || [q.answer]).map(function(a) { return a.toLowerCase(); });
+      const isCorrect = accepted.indexOf(raw) !== -1;
+      runState.answered = true;
+
+      inputEl.disabled = true;
+      inputEl.classList.remove(`is-error`, `is-success`);
+      inputEl.classList.add(isCorrect ? `is-success` : `is-error`);
+      if (submitBtn) submitBtn.disabled = true;
+      if (hintBtn) hintBtn.disabled = true;
+
+      recordAndShowFeedback(q, isCorrect, inputEl.value.trim());
+    }
+
+    function revealTypingHint() {
+      if (runState.answered) return;
+      const q = runState.queue[runState.index];
+      const maskEl = document.getElementById(`typing-mask`);
+      const hintBtn = document.getElementById(`btn-reveal-hint`);
+      if (!q || !maskEl) return;
+
+      const target = q.answer;
+      runState.hintCharsRevealed = Math.min(target.length - 1, runState.hintCharsRevealed + 1);
+      const masked = target.split(``).map(function(ch, i) {
+        if (ch === ` `) return `  `;
+        if (i < runState.hintCharsRevealed || i === target.length - 1) return ch;
+        return `_`;
+      }).join(` `);
+
+      maskEl.textContent = `${masked}（提示已展開）`;
+      if (hintBtn && runState.hintCharsRevealed >= target.length - 1) {
+        hintBtn.disabled = true;
+      }
+    }
+
+    function handleTypingKeydown(event) {
+      if (event.key === `Enter`) {
+        event.preventDefault();
+        if (!runState.answered) {
+          submitTypingAnswer();
+        } else {
+          goNextQuestion();
+        }
+      }
+    }
+
+    function recordAndShowFeedback(q, isCorrect) {
+      appState.resultsById[q.id] = isCorrect;
+      runState.runResults[q.id] = isCorrect;
+
+      if (isCorrect) {
+        appState.currentStreak += 1;
+        if (appState.currentStreak > appState.bestStreak) {
+          appState.bestStreak = appState.currentStreak;
+        }
+      } else {
+        appState.currentStreak = 0;
+      }
+
+      saveAppState();
+      renderKPIs();
+      renderStageMap();
+
+      const fbPanel = document.getElementById(`feedback-panel`);
+      const fbTitle = document.getElementById(`feedback-title`);
+      const fbPill = document.getElementById(`feedback-answer-pill`);
+      const fbExplain = document.getElementById(`feedback-explain`);
+      const nextBtn = document.getElementById(`btn-next-question`);
+      const progFillEl = document.getElementById(`quiz-progress-fill`);
+
+      if (progFillEl) {
+        const pct = Math.round(((runState.index + 1) / runState.queue.length) * 100);
+        progFillEl.style.width = `${pct}%`;
+      }
+
+      if (fbPanel && fbTitle && fbPill && fbExplain) {
+        fbPanel.classList.remove(`is-hidden`, `is-correct`, `is-wrong`);
+        fbPanel.classList.add(isCorrect ? `is-correct` : `is-wrong`);
+        fbTitle.className = `feedback-title ${isCorrect ? `correct` : `wrong`}`;
+        fbTitle.textContent = isCorrect
+          ? (appState.currentStreak >= 3 ? `答對了！連勝 ${appState.currentStreak} 題！` : `答對了！很棒！`)
+          : `這題答錯了，沒關係，看解析再記一次！`;
+        fbPill.textContent = `正確答案：${q.answer}`;
+        fbExplain.textContent = q.explain;
+      }
+
+      if (nextBtn) {
+        const isLast = runState.index >= runState.queue.length - 1;
+        nextBtn.innerHTML = isLast
+          ? `查看本輪結算 <i data-lucide="trophy" class="icon-sm" aria-hidden="true"></i>`
+          : `下一題 <i data-lucide="arrow-right" class="icon-sm" aria-hidden="true"></i>`;
+        if (window.lucide) window.lucide.createIcons();
+      }
+    }
+
+    function goNextQuestion() {
+      if (!runState.answered) return;
+      if (runState.index < runState.queue.length - 1) {
+        runState.index += 1;
+        renderCurrentQuestion();
+      } else {
+        showSummaryView();
+      }
+    }
+
+    function showSummaryView() {
+      const questionView = document.getElementById(`question-view`);
+      const summaryView = document.getElementById(`summary-view`);
+      if (questionView) questionView.classList.add(`is-hidden`);
+      if (summaryView) summaryView.classList.remove(`is-hidden`);
+
+      const total = runState.queue.length;
+      const correct = runState.queue.filter(function(q) { return runState.runResults[q.id] === true; }).length;
+      const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      const heading = document.getElementById(`summary-heading`);
+      const sub = document.getElementById(`summary-subtitle`);
+      const rankLabel = document.getElementById(`summary-rank-label`);
+      const breakdownEl = document.getElementById(`summary-breakdown`);
+      const wrongBox = document.getElementById(`summary-wrong-box`);
+      const wrongList = document.getElementById(`summary-wrong-list`);
+      const nextStageBtn = document.getElementById(`btn-summary-next-stage`);
+      const retryWrongBtn = document.getElementById(`btn-summary-retry-wrong`);
+
+      const who = appState.studentName ? `${appState.studentName} ` : ``;
+      if (heading) heading.textContent = `${who}本輪答對 ${correct} / ${total} 題（${pct}%）`;
+      if (sub) {
+        sub.textContent = pct === 100
+          ? `滿分通關！你已經把這部分的單字與片語完全掌握了！`
+          : `答錯的題目已自動收入「錯題特訓」，建議再點選重練一次徹底記熟。`;
+      }
+      if (rankLabel) rankLabel.textContent = getRankInfo(pct);
+
+      // Breakdown by stage present in this run
+      if (breakdownEl) {
+        const rows = STAGES.map(function(st, idx) {
+          const inRun = runState.queue.filter(function(q) { return q.stageId === st.id; });
+          if (inRun.length === 0) return ``;
+          const ok = inRun.filter(function(q) { return runState.runResults[q.id] === true; }).length;
+          const stPct = Math.round((ok / inRun.length) * 100);
+          const colorClass = idx === 0 ? `` : `s${idx + 1}`;
+          return `
+            <div class="breakdown-item">
+              <div class="breakdown-row">
+                <span>第 ${st.num} 關｜${escapeHtml(st.title)}</span>
+                <span>${ok} / ${inRun.length} 題（${stPct}%）</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill ${colorClass}" style="width:${stPct}%"></div>
+              </div>
+            </div>
+          `;
+        }).join(``);
+        breakdownEl.innerHTML = rows;
+      }
+
+      // Wrong questions in this run
+      const wrongQs = runState.queue.filter(function(q) { return runState.runResults[q.id] === false; });
+      if (wrongBox && wrongList) {
+        if (wrongQs.length > 0) {
+          wrongBox.classList.remove(`is-hidden`);
+          wrongList.innerHTML = wrongQs.map(function(q) {
+            return `
+              <div class="wrong-item-card">
+                <strong>${escapeHtml(q.en.replace(/\n/g, ` `))}</strong>
+                <span style="color:var(--primary); font-weight:800;">正確答案：${escapeHtml(q.answer)}</span>
+                <span style="font-size:0.88rem; color:var(--on-surface-variant);">${escapeHtml(q.explain)}</span>
+              </div>
+            `;
+          }).join(``);
+        } else {
+          wrongBox.classList.add(`is-hidden`);
+          wrongList.innerHTML = ``;
+        }
+      }
+
+      if (nextStageBtn) {
+        if (runState.mode === `stage`) {
+          const idx = STAGES.findIndex(function(s) { return s.id === runState.stageId; });
+          if (idx >= 0 && idx < STAGES.length - 1) {
+            nextStageBtn.classList.remove(`is-hidden`);
+            nextStageBtn.innerHTML = `挑戰第 ${idx + 2} 關 <i data-lucide="arrow-right" class="icon-sm" aria-hidden="true"></i>`;
+          } else {
+            nextStageBtn.classList.remove(`is-hidden`);
+            nextStageBtn.innerHTML = `挑戰 30 題總闖關 <i data-lucide="arrow-right" class="icon-sm" aria-hidden="true"></i>`;
+          }
+        } else {
+          nextStageBtn.classList.add(`is-hidden`);
+        }
+      }
+
+      if (retryWrongBtn) {
+        const totalWrong = getWrongQuestionIds().length;
+        if (totalWrong > 0) {
+          retryWrongBtn.classList.remove(`is-hidden`);
+        } else {
+          retryWrongBtn.classList.add(`is-hidden`);
+        }
+      }
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    // ---- Student Info, Shuffle, Reset, Export ----
+    function saveStudentInfo() {
+      const clsEl = document.getElementById(`student-class`);
+      const seatEl = document.getElementById(`student-seat`);
+      const nameEl = document.getElementById(`student-name`);
+      appState.studentClass = clsEl ? clsEl.value.trim() : ``;
+      appState.studentSeat = seatEl ? seatEl.value.trim() : ``;
+      appState.studentName = nameEl ? nameEl.value.trim() : ``;
+      saveAppState();
+    }
+
+    function applyStudentInputs() {
+      const clsEl = document.getElementById(`student-class`);
+      const seatEl = document.getElementById(`student-seat`);
+      const nameEl = document.getElementById(`student-name`);
+      if (clsEl) clsEl.value = appState.studentClass || ``;
+      if (seatEl) seatEl.value = appState.studentSeat || ``;
+      if (nameEl) nameEl.value = appState.studentName || ``;
+    }
+
+    function toggleShuffle() {
+      appState.shuffleEnabled = !appState.shuffleEnabled;
+      updateShuffleButtonUI();
+      saveAppState();
+      startRun(runState.mode, runState.stageId);
+    }
+
+    function updateShuffleButtonUI() {
+      const btn = document.getElementById(`btn-shuffle-toggle`);
+      const label = document.getElementById(`shuffle-label`);
+      if (btn) btn.setAttribute(`aria-pressed`, appState.shuffleEnabled ? `true` : `false`);
+      if (label) label.textContent = appState.shuffleEnabled ? `隨機打亂中` : `順序出題`;
+    }
+
+    function handleResetAll(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `確定清除？再按一次`;
+        setTimeout(function() {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.textContent = `清除紀錄`;
+          }
+        }, 3500);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `清除紀錄`;
+      appState.resultsById = {};
+      appState.bestStreak = 0;
+      appState.currentStreak = 0;
+      saveAppState();
+      renderKPIs();
+      startRun(`stage`, `stage1`);
+    }
+
+    function exportScoreReport() {
+      const answeredIds = Object.keys(appState.resultsById);
+      const correctCount = answeredIds.filter(function(id) { return appState.resultsById[id] === true; }).length;
+      const totalQ = QUESTIONS.length;
+      const score = Math.round((correctCount / totalQ) * 100);
+
+      const lines = [
+        `國中英語八上 Unit 6（I'll Take Two Pairs of Gloves）單字與片語闖關成績單`,
+        `==================================================`,
+        `班級：${appState.studentClass || `未填寫`}  座號：${appState.studentSeat || `未填寫`}  姓名：${appState.studentName || `未填寫`}`,
+        `累積總分：${score} 分（答對 ${correctCount} / 總題數 ${totalQ} 題）`,
+        `最高連勝：${appState.bestStreak} 連對`,
+        ``,
+        `各關卡作答明細：`
+      ];
+
+      STAGES.forEach(function(st) {
+        const qs = QUESTIONS.filter(function(q) { return q.stageId === st.id; });
+        const stDone = qs.filter(function(q) { return typeof appState.resultsById[q.id] === `boolean`; }).length;
+        const stOk = qs.filter(function(q) { return appState.resultsById[q.id] === true; }).length;
+        lines.push(`- 第 ${st.num} 關（${st.title}）：答對 ${stOk} 題 / 已作答 ${stDone} 題（共 ${qs.length} 題）`);
+      });
+
+      const wrongQs = QUESTIONS.filter(function(q) { return appState.resultsById[q.id] === false; });
+      if (wrongQs.length > 0) {
+        lines.push(``);
+        lines.push(`待複習錯題：`);
+        wrongQs.forEach(function(q, idx) {
+          lines.push(`${idx + 1}. ${q.en.replace(/\n/g, ` `)} -> 正確答案：${q.answer}`);
+        });
+      }
+
+      const content = lines.join(`\n`);
+      const filename = `Unit6_單字闖關成績_${appState.studentName || `學生`}.txt`;
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: filename
+        });
+      } else {
+        const blob = new Blob([content], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement(`a`);
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      const statusEl = document.getElementById(`export-status`);
+      if (statusEl) statusEl.textContent = `成績單已匯出（${filename}）！`;
+    }
+
+    // ---- Cheat Sheet & Vocabulary Bank ----
+    function toggleCheatSheet() {
+      const body = document.getElementById(`cheat-sheet-body`);
+      const btn = document.getElementById(`btn-toggle-cheat`);
+      if (!body || !btn) return;
+      const isHidden = body.classList.contains(`is-hidden`);
+      if (isHidden) {
+        body.classList.remove(`is-hidden`);
+        btn.setAttribute(`aria-expanded`, `true`);
+        btn.textContent = `收合速記表`;
+        body.scrollIntoView({ behavior: `smooth`, block: `nearest` });
+      } else {
+        body.classList.add(`is-hidden`);
+        btn.setAttribute(`aria-expanded`, `false`);
+        btn.textContent = `展開速記表`;
+      }
+    }
+
+    function toggleVocabBank() {
+      const body = document.getElementById(`vocab-bank-body`);
+      const btn = document.getElementById(`btn-toggle-vocab`);
+      if (!body || !btn) return;
+      const isHidden = body.classList.contains(`is-hidden`);
+      if (isHidden) {
+        body.classList.remove(`is-hidden`);
+        btn.setAttribute(`aria-expanded`, `true`);
+        btn.textContent = `收合單字庫`;
+      } else {
+        body.classList.add(`is-hidden`);
+        btn.setAttribute(`aria-expanded`, `false`);
+        btn.textContent = `展開單字庫（${VOCAB_BANK.length} 筆）`;
+      }
+    }
+
+    function renderVocabChips() {
+      const row = document.getElementById(`vocab-category-chips`);
+      if (!row) return;
+      row.innerHTML = VOCAB_CATEGORIES.map(function(cat) {
+        const active = activeVocabCat === cat ? `is-active` : ``;
+        return `<button type="button" class="filter-chip ${active}" onclick="selectVocabCategory('${cat}')">${escapeHtml(cat)}</button>`;
+      }).join(``);
+    }
+
+    function selectVocabCategory(cat) {
+      activeVocabCat = cat;
+      renderVocabChips();
+      filterVocabBank();
+    }
+
+    function filterVocabBank() {
+      const grid = document.getElementById(`vocab-grid`);
+      const searchEl = document.getElementById(`vocab-search-input`);
+      if (!grid) return;
+
+      const kw = searchEl ? searchEl.value.trim().toLowerCase() : ``;
+      const items = VOCAB_BANK.filter(function(item) {
+        const matchCat = activeVocabCat === `全部` || item.cat === activeVocabCat;
+        const matchKw = !kw ||
+          item.word.toLowerCase().indexOf(kw) !== -1 ||
+          item.zh.toLowerCase().indexOf(kw) !== -1 ||
+          item.ex.toLowerCase().indexOf(kw) !== -1;
+        return matchCat && matchKw;
+      });
+
+      if (items.length === 0) {
+        grid.innerHTML = `<div class="vocab-card" style="grid-column:1/-1;"><strong>找不到符合「${escapeHtml(kw)}」的單字</strong><span class="vocab-ex">請試著清除搜尋關鍵字或切換回「全部」分類。</span></div>`;
+        return;
+      }
+
+      grid.innerHTML = items.map(function(item, idx) {
+        return `
+          <article class="vocab-card">
+            <div class="vocab-top">
+              <span class="vocab-word">${escapeHtml(item.word)}</span>
+              <div style="display:flex; align-items:center; gap:var(--space-xs);">
+                <span class="vocab-pos">${escapeHtml(item.pos)}</span>
+                <button type="button" class="btn btn-quiet btn-sm" style="min-height:44px; padding:var(--space-xs) var(--space-sm);" aria-label="唸出 ${escapeHtml(item.word)}" data-word="${escapeHtml(item.word)}" onclick="speakVocabWord(this)">
+                  <i data-lucide="volume-2" class="icon-sm" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+            <div class="vocab-zh">${escapeHtml(item.zh)}</div>
+            <div class="vocab-ex">${escapeHtml(item.ex)}</div>
+          </article>
+        `;
+      }).join(``);
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function speakVocabWord(btn) {
+      if (!btn || !btn.dataset) return;
+      speakText(btn.dataset.word || ``);
+    }
+
+    // ---- Keyboard Shortcuts (1-4 for options, Enter/Space for Next) ----
+    document.addEventListener(`keydown`, function(event) {
+      const tag = event.target && event.target.tagName ? event.target.tagName.toLowerCase() : ``;
+      if (tag === `input` || tag === `textarea`) return;
+
+      const q = runState.queue[runState.index];
+      if (!q) return;
+
+      const summaryView = document.getElementById(`summary-view`);
+      if (summaryView && !summaryView.classList.contains(`is-hidden`)) return;
+
+      if (!runState.answered && q.type === `choice`) {
+        if ([`1`, `2`, `3`, `4`].indexOf(event.key) !== -1) {
+          const idx = Number(event.key) - 1;
+          if (idx < runState.currentOptions.length) {
+            event.preventDefault();
+            submitChoiceAnswer(idx);
+          }
+        }
+      } else if (runState.answered && (event.key === `Enter` || event.key === ` `)) {
+        event.preventDefault();
+        goNextQuestion();
+      }
+    });
+
+    // ---- Init ----
+    async function initApp() {
+      await loadInitialState();
+      applyStudentInputs();
+      updateShuffleButtonUI();
+      renderKPIs();
+      renderVocabChips();
+      filterVocabBank();
+      startRun(`stage`, `stage1`);
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    if (document.readyState === `loading`) {
+      document.addEventListener(`DOMContentLoaded`, initApp);
+    } else {
+      initApp();
+    }
+  </script>
+</body>
+</html>
